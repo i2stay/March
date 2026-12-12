@@ -1,8 +1,5 @@
 # 代理补充列表
 
-# muse.ai
-DOMAIN-SUFFIX,muse.ai
-
 # IP地址归属地查询
 DOMAIN-SUFFIX,ping0.cc
 
